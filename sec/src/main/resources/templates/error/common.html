@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="'Error ' + ${status}">Error</title>
+</head>
+<body>
+    <h1 th:text="'에러 발생 (' + ${status} + ')'">에러 발생</h1>
+    <p th:text="${error}">에러 정보</p>
+    <p th:text="${message}">상세 메시지</p>
+    <a th:href="@{/}">홈으로 돌아가기</a>
+</body>
+</html>
